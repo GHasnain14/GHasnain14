@@ -12,7 +12,7 @@
 
 </div>
 
-I build safety and control systems for oil and gas wellsites at INTECH Process Automation: PLC-based wellhead control panels, PSD/ESD shutdown logic and DNP3 telemetry for sites in Saudi Arabia, the UAE and Iraq. B.Sc. in Mechatronics and Control Engineering from UET Lahore (2024).
+I build safety and basic process control systems for oil and gas at INTECH Process Automation: PLC-based wellhead control panels, PSD/ESD shutdown logic and DNP3 telemetry for sites in Saudi Arabia, the UAE and Iraq. B.Sc. in Mechatronics and Control Engineering from UET Lahore (2024).
 
 On my own time I work on the question that industry made me care about: **how can a controller learn from data and still be trusted in places where a failure is dangerous?** I'm applying for an MSc, with a PhD in mind.
 
