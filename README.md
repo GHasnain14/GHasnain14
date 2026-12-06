@@ -3,7 +3,7 @@
 # Hi, I'm Ghulam Hasnain
 
 <a href="https://sites.google.com/view/ghulam-hasnain/home">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=2F80ED&center=true&vCenter=true&width=640&lines=Mechatronics+and+Control+Engineer;Safety+and+control+systems+for+oil+and+gas;Learning-based+control+that+stays+safe;Computer+vision+for+robots+and+machines" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=2F80ED&center=true&vCenter=true&width=640&lines=Mechatronics+and+Control+Engineer;Safety+and+control+systems+for+energy+infrastructure;Learning-based+control+that+stays+safe;Computer+vision+for+robots+and+machines" alt="Typing intro" />
 </a>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-website-2F80ED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sites.google.com/view/ghulam-hasnain/home)
